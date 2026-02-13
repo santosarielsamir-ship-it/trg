@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anamnese TRG - Helena Paixão</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa, #e4ecf5);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+h3 {
+    text-align: center;
+    font-weight: normal;
+    color: #555;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 20px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.radio-group {
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 30px;
+    padding: 12px;
+    width: 100%;
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1a252f;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Anamnese – T.R.G.</h1>
+    <h3>Terapeuta: Helena Paixão</h3>
+
+    <form action="https://formsubmit.co/mercadosamir402@gmail.com" method="POST">
+
+        <!-- Configurações do FormSubmit -->
+        <input type="hidden" name="_subject" value="Nova Anamnese Recebida!">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+
+        <label>Nome:</label>
+        <input type="text" name="Nome" required>
+
+        <label>Cidade:</label>
+        <input type="text" name="Cidade">
+
+        <label>Celular:</label>
+        <input type="tel" name="Celular">
+
+        <label>Estado Civil:</label>
+        <input type="text" name="Estado Civil">
+
+        <label>Profissão:</label>
+        <input type="text" name="Profissao">
+
+        <label>1. O que te motivou buscar terapia?</label>
+        <textarea name="Motivacao"></textarea>
+
+        <label>2. Já consultou psicólogo, terapeuta ou psiquiatra antes? Qual experiência?</label>
+        <textarea name="Experiencia anterior"></textarea>
+
+        <label>3. Como você se sente em sua casa, dentro do contexto familiar?</label>
+        <textarea name="Contexto familiar"></textarea>
+
+        <label>4. Atualmente está tomando alguma medicação?</label>
+        <div class="radio-group">
+            <input type="radio" name="Medicacao" value="Sim"> Sim
+            <input type="radio" name="Medicacao" value="Não"> Não
+        </div>
+
+        <label>5. Como é sua relação com seus pais?</label>
+        <textarea name="Relacao com pais"></textarea>
+
+        <label>6. O que pensa sobre sua aparência física?</label>
+        <textarea name="Aparencia fisica"></textarea>
+
+        <label>7. Seus pais foram agressivos com você?</label>
+        <div class="radio-group">
+            <input type="radio" name="Pais agressivos" value="Sim"> Sim
+            <input type="radio" name="Pais agressivos" value="Não"> Não
+        </div>
+
+        <label>8. O que te faz sentir tristeza ao lembrar do passado?</label>
+        <textarea name="Tristeza passado"></textarea>
+
+        <label>9. Quais são seus maiores medos hoje?</label>
+        <textarea name="Maiores medos"></textarea>
+
+        <label>10. Pensa muito no passado?</label>
+        <div class="radio-group">
+            <input type="radio" name="Pensa no passado" value="Sim"> Sim
+            <input type="radio" name="Pensa no passado" value="Não"> Não
+        </div>
+
+        <button type="submit">Enviar Questionário</button>
+
+    </form>
+</div>
+
+</body>
+</html>
